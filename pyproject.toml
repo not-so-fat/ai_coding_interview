@@ -1,0 +1,8 @@
+[project]
+name = "ai-coding-interview"
+version = "0.1.0"
+description = "System design interview assessment"
+requires-python = ">=3.14"
+dependencies = [
+    "flask>=3.1.3",
+]
